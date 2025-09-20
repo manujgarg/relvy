@@ -5,6 +5,8 @@ services:
     container_name: backend
     ports:
       - "8000:8000"
+    environment:
+      - LLM_API_KEY={Your API key here}
 
   frontend:
     build: ./frontend
